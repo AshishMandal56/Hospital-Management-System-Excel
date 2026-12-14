@@ -41,15 +41,16 @@ The project is developed using Microsoft Excel with the help of formulas, Pivot 
 
 2. Patient Details
 
-"Patient Details" (Images/Patient-Details.png)
+<img width="1874" height="680" alt="patients" src="https://github.com/user-attachments/assets/470d37da-b2f6-4042-9a22-817b467ec1ed" />
 
-3. Billing Sheet
+Billing Sheet
 
-"Billing Sheet" (Images/Billing-Sheet.png)
+<img width="923" height="679" alt="billing" src="https://github.com/user-attachments/assets/42f10a8e-b15f-4868-9add-261a065f22b4" />
 
 4. AI Chatbox
 
-"AI Chatbox" (Images/AI-Chatbox.png)
+<img width="1207" height="724" alt="ai chatbox" src="https://github.com/user-attachments/assets/76a9cfc5-cc38-4f5d-b31d-abb67a7ec0b8" />
+
 
 👨‍💻 My Role
 

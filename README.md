@@ -36,7 +36,7 @@ The project is developed using Microsoft Excel with the help of formulas, Pivot 
 
 1. Dashboard
 
-<img width="1897" height="672" alt="deshboard" src="https://github.com/user-attachments/assets/733db931-4b7d-4d6d-be25-b9ebe7f2e6d4" />
+<img width="1297" height="672" alt="deshboard" src="https://github.com/user-attachments/assets/733db931-4b7d-4d6d-be25-b9ebe7f2e6d4" />
 
 
 2. Patient Details

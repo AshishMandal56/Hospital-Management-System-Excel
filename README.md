@@ -1,89 +1,71 @@
- 🏥 Hospital Management System Using Microsoft Excel
+🏥 Hospital Management System Using MS Excel
 
- 📌 About the Project
-The Hospital Management System is an Excel-based project developed using Microsoft Excel 2021. This project helps manage hospital records, patient information, billing details, and hospital performance through an interactive dashboard.
+📌 Project Overview
 
-## 🎯 Project Objectives
-- To maintain patient records efficiently.
-- To manage hospital billing and payment details.
-- To track admitted and discharged patients.
-- To analyze hospital revenue and patient statistics.
-- To create a professional and interactive dashboard.
+The Hospital Management System is an Excel-based project designed to manage hospital operations efficiently. It helps maintain patient records, manage billing information, track payments, and view important data through an interactive dashboard.
 
-## 🛠️ Tools & Technologies
+The project is developed using Microsoft Excel with the help of formulas, Pivot Tables, charts, VBA, and an AI-powered chatbox.
+
+🎯 Project Objectives
+
+- Manage patient information.
+- Maintain hospital billing records.
+- Calculate total billing amounts.
+- Analyze hospital data through an interactive dashboard.
+- Provide an AI-powered chatbox for basic project-related queries.
+
+🛠️ Technologies & Tools Used
+
 - Microsoft Excel 2021
-- Excel Formulas and Functions
-- Data Validation
-- Conditional Formatting
+- Excel Formulas
 - Pivot Tables
-- Charts and Graphs
-- VBA (if implemented)
-- OpenAI API (if successfully integrated)
+- Charts & Dashboard
+- VBA (Visual Basic for Applications)
+- AI Chatbox
 
-## ✨ Key Features
+✨ Key Features
 
-### 1. Patient Management
-- Patient ID
-- Patient Name
-- Age and Gender
-- Contact Information
-- Doctor and Department
-- Admission and Discharge Dates
-- Diagnosis and Patient Status
+1. Patient Record Management
+2. Billing Management System
+3. Automatic Calculations
+4. Interactive Dashboard
+5. Data Analysis using Pivot Tables
+6. AI Chatbox Integration
 
-### 2. Billing Management
-- Patient Billing Records
-- Treatment Charges
-- Room Charges
-- Medicine Charges
-- Total Bill Calculation
-- Payment Status
+📸 Project Screenshots
 
-### 3. Interactive Dashboard
-- Total Number of Patients
-- Admitted Patients
-- Discharged Patients
-- Department-wise Patient Analysis
-- Hospital Revenue Summary
-- Charts and Visual Reports
+1. Dashboard
 
-### 4. AI Chat Assistant
-- AI-powered chat interface (if implemented)
-- Hospital-related questions
-- Automated AI responses through API integration (if implemented)
+<img width="1897" height="672" alt="deshboard" src="https://github.com/user-attachments/assets/733db931-4b7d-4d6d-be25-b9ebe7f2e6d4" />
 
-## 📊 Excel Functions Used
-- SUM()
-- COUNTIF()
-- SUMIF()
-- IF()
-- VLOOKUP()
-- XLOOKUP()
-- Data Validation
-- Conditional Formatting
 
-## 📁 Project Files
-- Excel Workbook (.xlsx / .xlsm)
-- Project Report (PDF)
-- Dashboard Screenshots
-- README Documentation
+2. Patient Details
 
-## 🎓 Learning Outcomes
-- Improved Excel skills.
-- Learned data management and analysis.
-- Practiced dashboard creation.
-- Learned billing calculations and reporting.
-- Improved data visualization skills.
+"Patient Details" (Images/Patient-Details.png)
 
-## 🚀 Future Scope
-- Advanced AI integration.
-- Automated hospital reports.
-- Monthly revenue analysis.
-- Improved dashboard features.
+3. Billing Sheet
 
-## 👨‍💻 Developed By
-**Ashish Mandal**
+"Billing Sheet" (Images/Billing-Sheet.png)
 
-## 📝 Conclusion
-This project demonstrates how Microsoft Excel can be used to manage hospital information, maintain billing records, and analyze hospital performance through an interactive dashboard.
-**Thank you for visiting my project!**
+4. AI Chatbox
+
+"AI Chatbox" (Images/AI-Chatbox.png)
+
+👨‍💻 My Role
+
+I worked on dashboard development, data visualization, and AI chatbox integration as part of the project.
+
+🚀 Future Improvements
+
+- Add more advanced features.
+- Improve dashboard design.
+- Enhance AI chatbox functionality.
+- Make the system more dynamic and user-friendly.
+
+👥 Project Type
+
+Academic Group Project
+
+📌 Conclusion
+
+This project helped us understand how Microsoft Excel can be used to develop a basic Hospital Management System. It also improved our practical knowledge of Excel, data analysis, dashboard creation, and automation.
